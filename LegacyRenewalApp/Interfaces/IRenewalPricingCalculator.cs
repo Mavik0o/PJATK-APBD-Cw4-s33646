@@ -1,7 +1,5 @@
 ﻿namespace LegacyRenewalApp;
 
-public interface IRenewalPricingCalculator
-{
     public interface IRenewalPricingCalculator
     {
         RenewalPricingResult Calculate(
@@ -13,5 +11,3 @@ public interface IRenewalPricingCalculator
             bool includePremiumSupport,
             bool useLoyaltyPoints);
     }
-
-}

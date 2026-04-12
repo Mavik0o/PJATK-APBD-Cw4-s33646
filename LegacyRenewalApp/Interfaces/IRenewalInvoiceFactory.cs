@@ -1,7 +1,5 @@
 ﻿namespace LegacyRenewalApp;
 
-public interface IRenewalInvoiceFactory
-{
     public interface IRenewalInvoiceFactory
     {
         RenewalInvoice Create(
@@ -11,5 +9,3 @@ public interface IRenewalInvoiceFactory
             int seatCount,
             RenewalPricingResult pricing);
     }
-
-}
